@@ -1,0 +1,7 @@
+tensorflow
+numpy
+matplotlib
+pandas
+pillow
+scikit-learn
+jupyter
